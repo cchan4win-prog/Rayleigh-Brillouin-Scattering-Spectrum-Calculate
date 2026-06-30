@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+
+# Local data and generated outputs
+*.nc
+*.grib
+*.zip
+*.pdf
+*.docx
+*.png
+*.csv
+*_outputs/
+pipeline_test_outputs/
+tmp/
+
+# Project-specific research/source material not needed for the runnable package
+equation/
+T6 model/
+
+# Local scan examples can contain instrument data; keep users' own files out by default.
+trans20151004130844.txt
